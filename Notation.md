@@ -40,5 +40,4 @@ These are the available operations:
 
 ## Exponentiation
 
-Any number $a^b$ is represented as `a^b`. For example, $x²$ may be expressed as `x^2`.
-
+Any number $a^b$ is represented as `a^b`. For example, $x^2$ may be expressed as `x^2`.
